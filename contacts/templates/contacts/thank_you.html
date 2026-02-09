@@ -1,0 +1,9 @@
+{% extends 'contacts/base.html' %}
+{% block title %}Thank You{% endblock %}
+{% block content %}
+<div class="text-center card-custom mx-auto" style="max-width: 700px;">
+  <h1 class="mb-4">Thank You!</h1>
+  <p class="lead mb-4">Your submission has been received successfully.</p>
+  <a href="{% url 'home' %}" class="btn btn-gold btn-lg">Back to Home</a>
+</div>
+{% endblock %}

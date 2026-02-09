@@ -1,0 +1,9 @@
+{% extends 'contacts/base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<div class="text-center card-custom mx-auto" style="max-width: 700px;">
+  <h1 class="mb-4">Welcome to Contact Manager</h1>
+  <p class="lead mb-4">Submit your contact details and manage them effortlessly.</p>
+  <a href="{% url 'contact' %}" class="btn btn-gold btn-lg">Go to Contact Form</a>
+</div>
+{% endblock %}

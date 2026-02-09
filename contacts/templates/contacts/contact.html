@@ -1,0 +1,29 @@
+{% extends 'contacts/base.html' %}
+{% block title %}Contact{% endblock %}
+{% block content %}
+<div class="card-custom mx-auto" style="max-width: 700px;">
+  <h1 class="mb-4 text-center">Contact Form</h1>
+  <form method="post" class="row g-3">
+    {% csrf_token %}
+    <div class="col-md-6">
+      <label class="form-label">Name</label>
+      <input type="text" name="name" class="form-control" placeholder="John Doe" required style">
+    </div>
+    <div class="col-md-6">
+      <label class="form-label">Email</label>
+      <input type="email" name="email" class="form-control" placeholder="john@example.com" required style">
+    </div>
+    <div class="col-md-6">
+      <label class="form-label">Phone</label>
+      <input type="text" name="phone" class="form-control" placeholder="+91 9548236573" required style">
+    </div>
+    <div class="col-12">
+      <label class="form-label">Message</label>
+      <textarea name="message" class="form-control" rows="5" placeholder="Your message here..." required style"></textarea>
+    </div>
+    <div class="col-12 text-center">
+      <button type="submit" class="btn btn-gold btn-lg mt-3">Submit</button>
+    </div>
+  </form>
+</div>
+{% endblock %}
